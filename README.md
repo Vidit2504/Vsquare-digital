@@ -1,6 +1,5 @@
-﻿from pathlib import Path
 
-readme = V² Digital Agency
+ V² Digital Agency
 
 **Your Digital Problems. Solved.**  
 A responsive digital services platform that brings service discovery, package selection, customer inquiries, and payment-related interactions into one website.
